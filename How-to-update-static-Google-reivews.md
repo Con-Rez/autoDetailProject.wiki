@@ -1,1 +1,1 @@
-//Todo
+# How to update static Google Reivews
