@@ -48,4 +48,4 @@ This guide will provide the steps for future developers to use to update the sta
 <p class="card-text">The attention to detail was phenomenal. ... <p>
 ```
 
-2. This contains the actual review that was given. After copying the review text, please copy and paste after "class="card-text">", make sure you have the <p> tag to ensure the paragraph is correct. 
+2. This contains the actual review that was given. After copying the review text, please copy and paste after "class="card-text">". 
