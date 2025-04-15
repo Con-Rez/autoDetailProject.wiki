@@ -49,4 +49,5 @@ This guide will provide steps for future developers to use to change the photos 
 **3.** Click on any Video you want to edit
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideosEdit.png" width="900" height="400"/>
 **4.** Choose a file you would like to upload
-/**5.** Hit Save to apply changes to the photos on the site
+<br>
+**5.** Hit Save to apply changes to the photos on the site
