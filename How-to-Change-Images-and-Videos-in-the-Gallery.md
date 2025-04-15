@@ -39,3 +39,14 @@ This guide will provide steps for future developers to use to change the photos 
 <img src="https://github.com/user-attachments/assets/77459794-daf6-4555-9cde-25e3e8c206cd" width="800" height="400"/>
 
 **6.** This feature only adds a new photo. If you want to use that photo, you will have to write code for that. Otherwise, any newly uploaded photos will be in the database but will not be used or seen on the website.
+
+# How to change Videos on the gallery page
+
+**1.** Log into Admin portal
+<img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelHome.png" width="800" height="400"/>
+**2.** Click on the Videos Transformations Link
+<img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideos.png" width="800" height="400"/>
+**3.** Click on any Video you want to edit
+<img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideosEdit.pn" width="800" height="400"/>
+**4.** Choose a file you would like to upload
+**5.** Hit Save to apply changes to the photos on the site
