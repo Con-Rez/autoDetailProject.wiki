@@ -44,7 +44,7 @@ This guide will provide steps for future developers to use to change the photos 
 
 **1.** Log into Admin portal
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelHome.png" width="900" height="275"/>
-**2.** Click on the Videos Transformations Link
+**2.** Click on the Transformation Videos Link
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideos.png" width="900" height="350"/>
 **3.** Click on any Video you want to edit
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideosEdit.png" width="900" height="400"/>
