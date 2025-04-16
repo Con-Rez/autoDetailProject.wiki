@@ -6,6 +6,7 @@ This guide will provide steps for future developers to use to change the photos 
 - [Login to Admin portal](#Admin-Portal-Login)
 - [Editing Photos](#Edit-Photos)
 - [Adding New Photos to Database](#Adding-Photos)
+- [Editing Videos](#Edit-Videos)
 
 ## Admin Portal Login
 **1.** Visit Admin access here: http://127.0.0.1:8000/admin  
@@ -40,7 +41,7 @@ This guide will provide steps for future developers to use to change the photos 
 
 **6.** This feature only adds a new photo. If you want to use that photo, you will have to write code for that. Otherwise, any newly uploaded photos will be in the database but will not be used or seen on the website.
 
-# How to change Videos on the gallery page
+# Edit Videos
 
 **1.** Log into Admin portal
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelHome.png" width="900" height="275"/>
