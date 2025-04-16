@@ -48,6 +48,6 @@ This guide will provide steps for future developers to use to change the photos 
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideos.png" width="900" height="350"/>
 **3.** Click on any Video you want to edit
 <img src="https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/adminPanelVideosEdit.png" width="900" height="400"/>
-**4.** Choose a file you would like to upload
+**4.** Choose a file you would like to upload (Landscape videos is the best looking orientation)
 <br>
-**5.** Hit Save to apply changes to the photos on the site
+**5.** Hit Save to apply changes to the videos on the site
