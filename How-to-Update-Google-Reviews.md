@@ -11,9 +11,7 @@ This guide will provide the steps for future developers to use to update the sta
 ## Admin Panel Access
 1. Follow the directions in the [Deployment](https://github.com/Con-Rez/autoDetailProject?tab=readme-ov-file#deployment) section of README
 2. Access the [Admin Page](http://127.0.0.1:8000/admin/)
-3. Login using these credentials:
-   - Username: akadmin
-   - Password: Carmaker8DivisiveCinema
+3. Login using provided admin credentials
 <img width="462" alt="reviewLogin" src="https://github.com/user-attachments/assets/dff8799f-99be-4317-a65b-ef8f3ac44b74" />
 
 ## Where Reviews Are
