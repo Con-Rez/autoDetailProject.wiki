@@ -12,8 +12,7 @@ This guide will provide steps for future developers to use to change the photos 
 **1.** Visit Admin access here: http://127.0.0.1:8000/admin  
 <img src="https://github.com/user-attachments/assets/9c7ac5df-d363-45d4-8342-94fd80408bed" width="400" height="75"/>
 
-**2.** Enter "akadmin" for Admin user  
-**3.** Enter "Carmaker8DivisiveCinema" for admin password  
+**2.** Login with admin credentials  
 <img src="https://github.com/user-attachments/assets/72b3ebc5-cf0a-4bcf-ad00-a633fba0999b" width="700" height="400"/>
  
 ## Edit Photos
