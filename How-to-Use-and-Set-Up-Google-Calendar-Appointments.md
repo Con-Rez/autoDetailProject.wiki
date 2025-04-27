@@ -64,6 +64,8 @@ If your customers **book appointments directly from your embedded Google Calenda
 - To **cancel or reschedule**, open the email confirmation or calendar invite. Look for the link or button to modify your appointment.  
   - If you do not see an option to reschedule, you may need to contact the business directly.
 
+![How to cancel appointment after booked](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/appointmentsExampleCancellation.png?raw=true)
+
 ---
 
 ## 6. Managing the Time Zone (For Owners/ Admins)
