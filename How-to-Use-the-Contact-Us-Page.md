@@ -20,6 +20,7 @@ To prevent spam and ensure security, users must first complete a CAPTCHA challen
 Submitting the Form:
 Click the Submit button.
 You’ll see a confirmation message once the form has been successfully submitted.
+
 ![picture after the form has been submitted](https://github.com/user-attachments/assets/fdbf3dde-8c1a-4683-a416-0f5d7fb0e137)
 
 ## After Submitting the Contact Us Form
