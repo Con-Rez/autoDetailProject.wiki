@@ -5,13 +5,13 @@ This page explains how to use the Services Calculator and promo codes.
 ---
 ## 1. Customers
 
-### What it does
+### What the Service Calculator does
 * Lets you pick services you want.
 * Shows total cost and total time right away.
 * Lets you enter a promo code to get a discount.
 * Shows how much money you save if the promo code works.
 
-### How to use it
+### How to use the Service Calculator
 1. Open the **Schedule Appointment** page.
 2. Look at the list of services.
 3. For each service you want, tick the checkbox.
