@@ -44,6 +44,9 @@ If your customers **book appointments directly from your embedded Google Calenda
 ## 4. Confirming Your Appointment
 
 1. After selecting your date and time, the system will prompt you to **enter your name, email address**, and other relevant information (e.g., phone number, reason for visit).
+
+![Prompt to enter information when confirming appointment.](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/appointmentsExample2.png?raw=true)
+
 2. Click **Book** to finalize the appointment.
 3. A confirmation email and/or calendar invite will then be sent to the email address you provided.
 
