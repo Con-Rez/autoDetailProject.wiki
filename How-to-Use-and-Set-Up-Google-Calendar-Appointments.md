@@ -53,6 +53,8 @@ If your customers **book appointments directly from your embedded Google Calenda
 
 3. A confirmation email and/or calendar invite will then be sent to the email address you provided.
 
+![Appointment confirmation email](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/appointmentExampleConfirmationEmail.png?raw=true)
+
 ---
 
 ## 5. Reviewing and Managing Appointments
