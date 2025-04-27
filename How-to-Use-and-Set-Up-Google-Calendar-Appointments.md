@@ -48,6 +48,9 @@ If your customers **book appointments directly from your embedded Google Calenda
 ![Prompt to enter information when confirming appointment.](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/appointmentsExample2.png?raw=true)
 
 2. Click **Book** to finalize the appointment.
+
+![Confirmation after booking appointment](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/appointmentsExampleConfirmed.png?raw=true)
+
 3. A confirmation email and/or calendar invite will then be sent to the email address you provided.
 
 ---
