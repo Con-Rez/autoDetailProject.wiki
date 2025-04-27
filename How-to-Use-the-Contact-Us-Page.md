@@ -29,5 +29,5 @@ Once a user submits the Contact Us form, the message is automatically sent to th
 
 ## Do Users Need to Be Signed into Google to Submit the Form?
 * No, users do not need to be signed into Google to use the Contact Us form.
-* If the user is not signed in, they simply have to fill out all fields manually.
-* Either way, the form works the same the message will still be successfully delivered.
+* They must manually fill in all required fields (Name, Email, and Message).
+* After filling out the fields and submitting the form, the message will still be successfully delivered.
