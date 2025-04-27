@@ -8,6 +8,9 @@
 2. Add a remote to your local repository `heroku git:remote -a auto-detail-project`
 3. Deploy using `git push heroku main`
 refer to https://devcenter.heroku.com/articles/git for more detail
+![](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/HerokuExample1.png)
+
 # Management
 ### Enable or disable the website
-Heroku dashboard -> auto-detail-project -> Resources -> Edit dyno formation(pencil icon)
+Heroku dashboard -> auto-detail-project -> Resources -> Edit dyno formation
+![](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/HerokuExample2.png)
