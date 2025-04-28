@@ -2,9 +2,6 @@
 
 This page explains how to use the Services Calculator and promo codes.
 
----
-## 1. Customers
-
 ### What the Service Calculator does
 * Lets you pick services you want.
 * Shows total cost and total time right away.
@@ -32,3 +29,13 @@ This page explains how to use the Services Calculator and promo codes.
 <img src="https://github.com/user-attachments/assets/1cc0fcf6-b87c-4f3c-aba7-337c255f7b30">
 <img src="https://github.com/user-attachments/assets/3b30fadc-f7f6-4729-b390-c5bf24e264d8">
 <img src="https://github.com/user-attachments/assets/e89189f2-1590-4ea0-b900-0fa3b8b1a547">
+
+---
+FAQ
+
+| Question | Answer |
+|----------|--------|
+| **Is the calculator a quote?** | No, it is only an estimate. Final cost may be different. |
+| **Why does it say my promo code is invalid?** | The code might be wrong, expired, or typed incorrectly. Double-check spelling and dates. |
+| **Can customers use two promo codes?** | No. Only one promo code can be applied at a time. |
+| **Why isn’t my new service showing?** | Make sure you saved it. Refresh the appointment page. Clear browser cache if needed. |
