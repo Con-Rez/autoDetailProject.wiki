@@ -14,8 +14,7 @@ To prevent spam and ensure security, users must first complete a CAPTCHA challen
    Name: Enter your name
    Email: Provide a valid email address
    Message: Write your message or inquiry
-   ![contact us](https://github.com/user-attachments/assets/17c544a5-1116-47a1-8356-b596a5c0fa35)
-    ![ContactUs Screenshot](https://github.com/user-attachments/assets/5c6c7c44-42e3-49a7-bd30-9f4a0f8e2971)
+   ![ContactUs Screenshot](https://github.com/user-attachments/assets/5c6c7c44-42e3-49a7-bd30-9f4a0f8e2971)
 
 
 Submitting the Form:
