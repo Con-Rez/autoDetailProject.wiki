@@ -12,9 +12,9 @@ Open your web browser and go to [www.akautodetails.com](http://www.akautodetails
 ## 2. Navigate to the Appointments Page
 Click on the **"Schedule Appointment"** link at the top of the page.
 
-This will take you to our appointment scheduling page.
-
 ![Schedule Appointment Page](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/homepageScheduleAppoinmentHighlighted.png)
+
+This will take you to our appointment scheduling page.
 
 ---
 
@@ -25,6 +25,7 @@ Scroll down the page until you see a CAPTCHA.
 
 - **Enter the letters** displayed.
 - Click **Submit** to continue.
+- If the CAPTCHA was entered correctly, you will now able to schedule an appointment.
 
 ![Completed CAPTCHA](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/scheduleAppointmentSolvedCaptcha.png)
 
