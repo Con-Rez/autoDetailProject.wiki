@@ -14,3 +14,7 @@ refer to https://devcenter.heroku.com/articles/git for more detail
 ### Enable or disable the website
 Heroku dashboard -> auto-detail-project -> Resources -> Edit dyno formation
 ![](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/HerokuExample2.png)
+
+### Environment Variables (.env)
+Secrets from the .env file can be entered as Config Vars under Settings
+![](https://github.com/Con-Rez/autoDetailProject/blob/main/docs/images/HerokuExample3.png)
