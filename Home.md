@@ -1,4 +1,4 @@
-# Welcome to the autoDetailProject wiki, also known as the User Manual!
+# Welcome to the autoDetailProject wiki, also known as the Project Manual!
 
 This document is provided for a reference page for any users with questions regarding performing the functionalities of the **AK Auto Detail Website** for the business owner Adam, and any employees inquiring how to perform the tasks given to them using the admin panel. The website was designed to allow for easy use by both user and admin. 
 
