@@ -39,13 +39,3 @@
 
 <img src="https://github.com/user-attachments/assets/57dbd77f-a00e-4256-9af0-824d9fb69ca9">
 <img src="https://github.com/user-attachments/assets/735b1265-6f3d-460d-9bc3-e59427c73f8e">
-
----
-## 3. FAQ
-
-| Question | Answer |
-|----------|--------|
-| **Is the calculator a quote?** | No, it is only an estimate. Final cost may be different. |
-| **Why does it say my promo code is invalid?** | The code might be wrong, expired, or typed incorrectly. Double-check spelling and dates. |
-| **Can customers use two promo codes?** | No. Only one promo code can be applied at a time. |
-| **Why isn’t my new service showing?** | Make sure you saved it. Refresh the appointment page. Clear browser cache if needed. |
